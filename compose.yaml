@@ -1,0 +1,144 @@
+name: policy-rag
+x-api: &api
+  build:
+    context: .
+    target: api
+  restart: unless-stopped
+  labels:
+    rag.metrics: app
+  healthcheck:
+    test: ['CMD', 'python', '-c', "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/readyz', timeout=4)"]
+    interval: 10s
+    timeout: 5s
+    retries: 6
+    start_period: 20s
+  logging:
+    driver: json-file
+    options: {max-size: 10m, max-file: '3'}
+x-qdrant: &qdrant
+  image: qdrant/qdrant:v1.14.1
+  restart: unless-stopped
+  environment:
+    QDRANT__CLUSTER__ENABLED: 'true'
+    QDRANT__TELEMETRY_DISABLED: 'true'
+  labels:
+    rag.metrics: qdrant
+  entrypoint: ['/qdrant/qdrant']
+  healthcheck:
+    test: ['CMD-SHELL', "bash -ec 'exec 3<>/dev/tcp/127.0.0.1/6333; printf \"GET /readyz HTTP/1.0\\r\\n\\r\\n\" >&3; head -n1 <&3 | grep -q \" 200 \"'"]
+    interval: 5s
+    timeout: 3s
+    retries: 10
+services:
+  gateway:
+    <<: *api
+    environment:
+      ROLE: gateway
+      EMBEDDING_URL: http://lb:8002
+      RETRIEVAL_URL: http://lb:8003
+      GENERATION_URL: http://lb:8004
+      QUERY_API_KEY: ${QUERY_API_KEY:-}
+      MAX_INFLIGHT: '128'
+  ingestion:
+    <<: *api
+    build: {context: ., target: worker}
+    environment:
+      ROLE: ingestion
+      INDEXEMBED_URL: http://lb:8005
+      QDRANT_URL: http://lb:6333
+      INGEST_API_KEY: ${INGEST_API_KEY:-}
+      MAX_INFLIGHT: '2'
+  embedding:
+    <<: *api
+    build: {context: ., target: embedding}
+    environment:
+      ROLE: embedding
+      MAX_INFLIGHT: '8'
+  indexembed:
+    <<: *api
+    build: {context: ., target: embedding}
+    environment:
+      ROLE: indexembed
+      MAX_INFLIGHT: '3'
+  retrieval:
+    <<: *api
+    environment:
+      ROLE: retrieval
+      QDRANT_URL: http://lb:6333
+  generation:
+    <<: *api
+    environment:
+      ROLE: generation
+      GEN_MODE: ${GEN_MODE:-live}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.openai.com/v1}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4.1-mini}
+      LLM_INPUT_USD_PER_M: ${LLM_INPUT_USD_PER_M:-0}
+      LLM_OUTPUT_USD_PER_M: ${LLM_OUTPUT_USD_PER_M:-0}
+      SIMULATED_LLM_DELAY: ${SIMULATED_LLM_DELAY:-.08}
+  lb:
+    image: haproxy:3.1-alpine
+    restart: unless-stopped
+    ports: ['127.0.0.1:18000:8000', '127.0.0.1:8001:8001']
+    volumes: ['./ops/haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro']
+  qdrant-1:
+    <<: *qdrant
+    command: ['--uri', 'http://qdrant-1:6335']
+    volumes: [q1:/qdrant/storage]
+  qdrant-2:
+    <<: *qdrant
+    command: ['--bootstrap', 'http://qdrant-1:6335', '--uri', 'http://qdrant-2:6335']
+    depends_on:
+      qdrant-1: {condition: service_healthy}
+    volumes: [q2:/qdrant/storage]
+  qdrant-3:
+    <<: *qdrant
+    command: ['--bootstrap', 'http://qdrant-1:6335', '--uri', 'http://qdrant-3:6335']
+    depends_on:
+      qdrant-1: {condition: service_healthy}
+    volumes: [q3:/qdrant/storage]
+  prometheus:
+    image: prom/prometheus:v3.4.1
+    user: root
+    restart: unless-stopped
+    ports: ['127.0.0.1:9090:9090']
+    volumes:
+      - ./ops/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./ops/alerts.yml:/etc/prometheus/alerts.yml:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - prometheus:/prometheus
+  loki:
+    image: grafana/loki:3.5.1
+    restart: unless-stopped
+    command: ['-config.file=/etc/loki/config.yaml']
+    volumes: ['./ops/loki.yml:/etc/loki/config.yaml:ro', 'loki:/loki']
+  alloy:
+    image: grafana/alloy:v1.9.2
+    user: root
+    restart: unless-stopped
+    command: ['run', '--storage.path=/var/lib/alloy', '/etc/alloy/config.alloy']
+    volumes:
+      - ./ops/config.alloy:/etc/alloy/config.alloy:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - alloy:/var/lib/alloy
+  grafana:
+    image: grafana/grafana:12.0.1
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Set GRAFANA_ADMIN_PASSWORD in .env}
+      GF_USERS_ALLOW_SIGN_UP: 'false'
+    ports: ['127.0.0.1:3000:3000']
+    volumes:
+      - ./ops/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./ops/grafana/dashboards:/etc/grafana/dashboards:ro
+      - grafana:/var/lib/grafana
+  cadvisor:
+    image: gcr.io/cadvisor/cadvisor:v0.49.2
+    privileged: true
+    restart: unless-stopped
+    volumes:
+      - /:/rootfs:ro
+      - /var/run:/var/run:ro
+      - /sys:/sys:ro
+      - /var/lib/docker:/var/lib/docker:ro
+volumes: {q1: {}, q2: {}, q3: {}, grafana: {}, prometheus: {}, loki: {}, alloy: {}}

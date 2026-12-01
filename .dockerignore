@@ -1,0 +1,4 @@
+*
+!ragops/
+!ragops/*.py
+!requirements*.txt

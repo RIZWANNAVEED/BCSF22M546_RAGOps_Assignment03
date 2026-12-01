@@ -1,0 +1,18 @@
+groups:
+- name: rag-operations
+  rules:
+  - alert: RagHighLatency
+    expr: histogram_quantile(0.95, sum by(le) (rate(rag_request_seconds_bucket{service="gateway",route="/query"}[2m]))) > 3
+    for: 1m
+    labels: {severity: warning}
+    annotations: {summary: 'Gateway P95 exceeds three seconds'}
+  - alert: RagHighErrorRate
+    expr: (sum(rate(rag_requests_total{service="gateway",route="/query",status=~"5..|429"}[2m])) / clamp_min(sum(rate(rag_requests_total{service="gateway",route="/query"}[2m])),0.001)) > 0.05
+    for: 1m
+    labels: {severity: warning}
+    annotations: {summary: 'Over five percent of queries fail or are rejected'}
+  - alert: RagCoreServiceUnavailable
+    expr: (sum(up{job="apps",component="gateway"}) or on() vector(0)) < 1 or (sum(up{job="apps",component="embedding"}) or on() vector(0)) < 1 or (sum(up{job="apps",component="retrieval"}) or on() vector(0)) < 1 or (sum(up{job="apps",component="generation"}) or on() vector(0)) < 1 or sum(up{job="qdrant"}) < 2
+    for: 20s
+    labels: {severity: critical}
+    annotations: {summary: 'A core service or Qdrant quorum is unavailable'}

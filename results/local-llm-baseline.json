@@ -1,0 +1,643 @@
+{
+  "label": "Qwen2.5-0.5B-Instruct Q4_K_M via llama.cpp b6000",
+  "modes": [
+    "live"
+  ],
+  "config": {
+    "chunk_size": 512,
+    "overlap": 10,
+    "top_k": 5,
+    "workers": 2
+  },
+  "summary": {
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.0,
+    "context_precision": 0.14166666666666666,
+    "context_recall": 0.1875,
+    "answer_correctness": 0.0,
+    "unanswerable_abstention": 0,
+    "irrelevant_abstention": 0,
+    "total": 50,
+    "errors": 38,
+    "mean_latency_ms": 22248.333583333333,
+    "input_tokens": 31065,
+    "output_tokens": 237,
+    "estimated_usd": 0.0,
+    "answered": 0
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "category": "factual",
+      "question": "What is the maximum insured age for domestic air travel?",
+      "reference_answer": "The domestic wording sets the maximum insured age at 65 years.",
+      "abstained": true,
+      "latency_ms": 37121.972,
+      "timings_ms": {
+        "embedding": 16.811,
+        "retrieval": 11.367,
+        "generation": 37093.717
+      },
+      "usage": {
+        "input_tokens": 2297,
+        "output_tokens": 40,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:1",
+        "Domestic-Air-Travel-Policy-Wording.pdf:1"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.0,
+      "mode": "live"
+    },
+    {
+      "id": "Q02",
+      "category": "factual",
+      "question": "What is the maximum trip length under domestic air travel insurance?",
+      "reference_answer": "A covered domestic trip must last no more than seven days.",
+      "abstained": true,
+      "latency_ms": 18424.423,
+      "timings_ms": {
+        "embedding": 14.701,
+        "retrieval": 11.64,
+        "generation": 18397.993
+      },
+      "usage": {
+        "input_tokens": 2415,
+        "output_tokens": 13,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3",
+        "Domestic-Air-Travel-Policy-Wording.pdf:1",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:4",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:6"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.3333333333333333,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "live"
+    },
+    {
+      "id": "Q03",
+      "category": "factual",
+      "question": "What territory does domestic air travel insurance cover?",
+      "reference_answer": "It covers Pakistan outside the insured's city of residence.",
+      "abstained": true,
+      "latency_ms": 9235.468,
+      "timings_ms": {
+        "embedding": 21.844,
+        "retrieval": 14.175,
+        "generation": 9199.289
+      },
+      "usage": {
+        "input_tokens": 2185,
+        "output_tokens": 13,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:3",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:21",
+        "Domestic-Air-Travel-Policy-Wording.pdf:1",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:6"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.0,
+      "mode": "live"
+    },
+    {
+      "id": "Q04",
+      "category": "factual",
+      "question": "Who qualifies as the common carrier under the domestic air travel wording?",
+      "reference_answer": "A commercial public airline.",
+      "abstained": true,
+      "latency_ms": 21730.027,
+      "timings_ms": {
+        "embedding": 16.059,
+        "retrieval": 10.181,
+        "generation": 21703.558
+      },
+      "usage": {
+        "input_tokens": 2321,
+        "output_tokens": 13,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:3",
+        "Domestic-Air-Travel-Policy-Wording.pdf:7",
+        "Domestic-Air-Travel-Policy-Wording.pdf:15",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:12"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.0,
+      "mode": "live"
+    },
+    {
+      "id": "Q05",
+      "category": "factual",
+      "question": "What maximum insured age is listed for ordinary international air travel coverage?",
+      "reference_answer": "The international wording lists a general maximum age of 85 years.",
+      "abstained": true,
+      "latency_ms": 24744.66,
+      "timings_ms": {
+        "embedding": 16.403,
+        "retrieval": 17.42,
+        "generation": 24710.752
+      },
+      "usage": {
+        "input_tokens": 2580,
+        "output_tokens": 13,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:1",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:19",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:2"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.3333333333333333,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "live"
+    },
+    {
+      "id": "Q06",
+      "category": "factual",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q07",
+      "category": "factual",
+      "question": "What trip duration maxima are stated in the international travel wording?",
+      "reference_answer": "The purchased programme determines whether the maximum is 62 or 92 consecutive days abroad.",
+      "abstained": true,
+      "latency_ms": 11468.49,
+      "timings_ms": {
+        "embedding": 14.559,
+        "retrieval": 13.473,
+        "generation": 11440.327
+      },
+      "usage": {
+        "input_tokens": 2416,
+        "output_tokens": 13,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:4",
+        "Domestic-Air-Travel-Policy-Wording.pdf:1",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:6",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.0,
+      "mode": "live"
+    },
+    {
+      "id": "Q08",
+      "category": "factual",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q09",
+      "category": "factual",
+      "question": "Who must be notified immediately when a private car is stolen?",
+      "reference_answer": "Notify the police immediately and give the insurer immediate written notice of the loss.",
+      "abstained": true,
+      "latency_ms": 14340.559,
+      "timings_ms": {
+        "embedding": 15.18,
+        "retrieval": 11.946,
+        "generation": 14313.344
+      },
+      "usage": {
+        "input_tokens": 2783,
+        "output_tokens": 13,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:15",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Motor-Insurance-Policy-Wording.pdf:3",
+        "Home-Insurance-Policy-Wording.pdf:12"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "live"
+    },
+    {
+      "id": "Q10",
+      "category": "factual",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q11",
+      "category": "factual",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q12",
+      "category": "factual",
+      "question": "How does the personal accident wording define total disablement?",
+      "reference_answer": "It entirely prevents the insured from carrying on their occupation or usual duties.",
+      "abstained": true,
+      "latency_ms": 29911.906,
+      "timings_ms": {
+        "embedding": 16.769,
+        "retrieval": 32.955,
+        "generation": 29862.065
+      },
+      "usage": {
+        "input_tokens": 2776,
+        "output_tokens": 13,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Personal-Accident-Insurance-Policy-Wording.pdf:1",
+        "Personal-Accident-Insurance-Policy-Wording.pdf:1",
+        "Domestic-Air-Travel-Policy-Wording.pdf:4",
+        "Personal-Accident-Insurance-Policy-Wording.pdf:2",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:13"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "live"
+    },
+    {
+      "id": "Q13",
+      "category": "factual",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q14",
+      "category": "factual",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q15",
+      "category": "factual",
+      "question": "What creatures besides road vehicles are named in the home impact damage endorsement?",
+      "reference_answer": "The endorsement names horses and cattle.",
+      "abstained": true,
+      "latency_ms": 30021.367,
+      "timings_ms": {
+        "embedding": 15.027,
+        "retrieval": 10.371,
+        "generation": 29995.881
+      },
+      "usage": {
+        "input_tokens": 2453,
+        "output_tokens": 13,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Home-Insurance-Policy-Wording.pdf:6",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Home-Insurance-Policy-Wording.pdf:3",
+        "Home-Insurance-Policy-Wording.pdf:12"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "live"
+    },
+    {
+      "id": "Q16",
+      "category": "complex",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q17",
+      "category": "complex",
+      "question": "When can the private-car insured authorize a repair without waiting for the insurer?",
+      "reference_answer": "The estimated cost must be no more than Rs. 500, a detailed estimate must be furnished promptly, and the insured must help verify necessity and reasonableness.",
+      "abstained": true,
+      "latency_ms": 24111.63,
+      "timings_ms": {
+        "embedding": 18.062,
+        "retrieval": 11.664,
+        "generation": 24081.806
+      },
+      "usage": {
+        "input_tokens": 2768,
+        "output_tokens": 13,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Motor-Insurance-Policy-Wording.pdf:3",
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Home-Insurance-Policy-Wording.pdf:12"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "live"
+    },
+    {
+      "id": "Q18",
+      "category": "complex",
+      "question": "What does private-car motor cover for recovery after covered damage disables the vehicle?",
+      "reference_answer": "Reasonable protection, removal to the nearest repairers and redelivery, capped at Rs. 500 per accident.",
+      "abstained": true,
+      "latency_ms": 24872.404,
+      "timings_ms": {
+        "embedding": 15.136,
+        "retrieval": 10.32,
+        "generation": 24846.867
+      },
+      "usage": {
+        "input_tokens": 2972,
+        "output_tokens": 40,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Motor-Insurance-Policy-Wording.pdf:3",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Domestic-Air-Travel-Policy-Wording.pdf:9"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "live"
+    },
+    {
+      "id": "Q19",
+      "category": "complex",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q20",
+      "category": "complex",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q21",
+      "category": "complex",
+      "question": "Does the domestic travel accidental-medical benefit pay for ordinary outpatient illness treatment?",
+      "reference_answer": "No. It covers eligible emergency accident hospitalization, with illness and outpatient treatment expressly excluded.",
+      "abstained": true,
+      "latency_ms": 20997.097,
+      "timings_ms": {
+        "embedding": 16.237,
+        "retrieval": 12.517,
+        "generation": 20968.26
+      },
+      "usage": {
+        "input_tokens": 3099,
+        "output_tokens": 40,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:7",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:6",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:18"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.5,
+      "context_recall": 0.5,
+      "answer_correctness": 0.0,
+      "mode": "live"
+    },
+    {
+      "id": "Q22",
+      "category": "complex",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q23",
+      "category": "complex",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q24",
+      "category": "complex",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q25",
+      "category": "complex",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q26",
+      "category": "cross",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q27",
+      "category": "cross",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q28",
+      "category": "cross",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q29",
+      "category": "cross",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q30",
+      "category": "cross",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q31",
+      "category": "cross",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q32",
+      "category": "cross",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q33",
+      "category": "cross",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q34",
+      "category": "cross",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q35",
+      "category": "cross",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q36",
+      "category": "exclusion",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q37",
+      "category": "exclusion",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q38",
+      "category": "exclusion",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q39",
+      "category": "exclusion",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q40",
+      "category": "exclusion",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q41",
+      "category": "unanswerable",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q42",
+      "category": "unanswerable",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q43",
+      "category": "unanswerable",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q44",
+      "category": "unanswerable",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q45",
+      "category": "unanswerable",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q46",
+      "category": "irrelevant",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q47",
+      "category": "irrelevant",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q48",
+      "category": "irrelevant",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q49",
+      "category": "irrelevant",
+      "error": "HTTPStatusError",
+      "status": 503
+    },
+    {
+      "id": "Q50",
+      "category": "irrelevant",
+      "error": "HTTPStatusError",
+      "status": 503
+    }
+  ],
+  "artifact_note": "Answer strings omitted. Reproduce with tools.evaluate to inspect generated text."
+}

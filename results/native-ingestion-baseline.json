@@ -1,0 +1,42 @@
+[
+  {
+    "filename": "Domestic-Air-Travel-Policy-Wording.pdf",
+    "chunk_size": 512,
+    "overlap": 10,
+    "outcome": "duplicate",
+    "document_id": "ae80d89e9b74db65e7a071025f62f9300f9fcad3274ed324b424840af0f52413",
+    "chunks": 22
+  },
+  {
+    "filename": "Home-Insurance-Policy-Wording.pdf",
+    "chunk_size": 512,
+    "overlap": 10,
+    "outcome": "duplicate",
+    "document_id": "8d2a051fcdd9761e7e63652d6b16740b026e6217d477a2b9cc94dfac2b6375f3",
+    "chunks": 20
+  },
+  {
+    "filename": "Motor-Insurance-Policy-Wording.pdf",
+    "chunk_size": 512,
+    "overlap": 10,
+    "outcome": "duplicate",
+    "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+    "chunks": 9
+  },
+  {
+    "filename": "Personal-Accident-Insurance-Policy-Wording.pdf",
+    "chunk_size": 512,
+    "overlap": 10,
+    "outcome": "duplicate",
+    "document_id": "3f9e8ee930dad928b48894b258f801da8a1fd67f9fdee281f2749f1b0d77d54d",
+    "chunks": 6
+  },
+  {
+    "filename": "Policy-Wording-ScheduleEx.-Countries.pdf",
+    "chunk_size": 512,
+    "overlap": 10,
+    "outcome": "duplicate",
+    "document_id": "cdc020b0c31acdd9fee680f6cd986eac1fb958dc4a6dcedf0549f0f70a7a0880",
+    "chunks": 33
+  }
+]

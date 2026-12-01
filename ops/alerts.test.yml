@@ -1,0 +1,45 @@
+rule_files: [alerts.yml]
+evaluation_interval: 10s
+tests:
+- interval: 10s
+  input_series:
+  - series: 'rag_request_seconds_bucket{service="gateway",route="/query",le="3"}'
+    values: '0+0x15'
+  - series: 'rag_request_seconds_bucket{service="gateway",route="/query",le="5"}'
+    values: '0+100x15'
+  - series: 'rag_request_seconds_bucket{service="gateway",route="/query",le="+Inf"}'
+    values: '0+100x15'
+  - series: 'rag_requests_total{service="gateway",route="/query",status="200"}'
+    values: '0+80x15'
+  - series: 'rag_requests_total{service="gateway",route="/query",status="503"}'
+    values: '0+20x15'
+  - series: 'up{job="apps",component="gateway"}'
+    values: '1+0x15'
+  - series: 'up{job="apps",component="embedding"}'
+    values: '0+0x15'
+  - series: 'up{job="apps",component="retrieval"}'
+    values: '1+0x15'
+  - series: 'up{job="apps",component="generation"}'
+    values: '1+0x15'
+  - series: 'up{job="qdrant",instance="q1"}'
+    values: '1+0x15'
+  - series: 'up{job="qdrant",instance="q2"}'
+    values: '1+0x15'
+  - series: 'up{job="qdrant",instance="q3"}'
+    values: '1+0x15'
+  alert_rule_test:
+  - eval_time: 2m
+    alertname: RagHighLatency
+    exp_alerts:
+    - exp_labels: {severity: warning}
+      exp_annotations: {summary: 'Gateway P95 exceeds three seconds'}
+  - eval_time: 2m
+    alertname: RagHighErrorRate
+    exp_alerts:
+    - exp_labels: {severity: warning}
+      exp_annotations: {summary: 'Over five percent of queries fail or are rejected'}
+  - eval_time: 40s
+    alertname: RagCoreServiceUnavailable
+    exp_alerts:
+    - exp_labels: {severity: critical}
+      exp_annotations: {summary: 'A core service or Qdrant quorum is unavailable'}

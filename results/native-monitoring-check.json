@@ -1,0 +1,15 @@
+{
+  "deployment": "Native monitoring validation, loopback with package dashboard and alert rules",
+  "dashboard_uid": "policy-rag-ops",
+  "dashboard_panels": 15,
+  "loki_found_request_id": "33a7e5474e944383bfc7590c8766d0ce",
+  "prometheus_scraped_gateway_status": 422,
+  "alert_rules_loaded": [
+    "RagHighLatency",
+    "RagHighErrorRate",
+    "RagCoreServiceUnavailable"
+  ],
+  "log_transport": "Direct Loki push of real gateway JSON stdout; Alloy Docker transport not exercised",
+  "promtool_synthetic_alert_tests": "all three rules fired on the expected test series",
+  "alloy_config_validation": "passed"
+}

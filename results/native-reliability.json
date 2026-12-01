@@ -1,0 +1,145 @@
+{
+  "invalid_pdf": {
+    "status": 422
+  },
+  "duplicate_pdf": {
+    "status": 200,
+    "outcome": "duplicate",
+    "chunks": 22
+  },
+  "query_during_indexing": {
+    "status": 503,
+    "upload_in_flight": true
+  },
+  "parallel_indexing": {
+    "status": 200,
+    "outcome": "indexed",
+    "chunks": 42
+  },
+  "no_context": {
+    "status": 200,
+    "abstained": true,
+    "instances": {
+      "gateway": "gateway",
+      "embedding": "embedding-1",
+      "retrieval": "retrieval"
+    },
+    "request_id": "be9dc4e58c524edf8d2a45c661413138"
+  },
+  "llm_unreachable": {
+    "status": 503,
+    "duration_ms": 147.6
+  },
+  "embedding_replica_down": [
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-2"
+      },
+      "request_id": "fe30cdbbf1ca4168856d32e35b08aef8"
+    },
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-1"
+      },
+      "request_id": "ba864067e033416f8cfa3034a3821acf"
+    },
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-2"
+      },
+      "request_id": "b5c716529df647848955244eef327906"
+    },
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-1"
+      },
+      "request_id": "df0b41da74e64f35b8304d237282f8d7"
+    }
+  ],
+  "initial_qdrant_peers": 3,
+  "baseline_collection": {
+    "status": "green",
+    "points_count": 90,
+    "settings": {
+      "vectors": {
+        "size": 384,
+        "distance": "Cosine"
+      },
+      "shard_number": 2,
+      "replication_factor": 3,
+      "write_consistency_factor": 2,
+      "on_disk_payload": true
+    }
+  },
+  "qdrant_node_down": [
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-2"
+      },
+      "request_id": "c4352402896a46a99be098b0cbeeb92c"
+    },
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-1"
+      },
+      "request_id": "b013d1c55c104f09adaa0b8863612110"
+    },
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-2"
+      },
+      "request_id": "077e97105487407a8c2190702f012d18"
+    },
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-1"
+      },
+      "request_id": "2509f156a1b64ee1ab139376016a8465"
+    }
+  ],
+  "prometheus_exposition": {
+    "gateway": true,
+    "retrieval": true,
+    "qdrant": true
+  }
+}

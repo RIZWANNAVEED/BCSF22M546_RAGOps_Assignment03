@@ -1,0 +1,11 @@
+# Demo runbook
+
+1. Start Docker Desktop and run the installation steps in README. Open Swagger, Grafana, and Prometheus Alerts. Wait for service readiness and complete the baseline corpus upload.
+2. Ask “What maximum applies to total personal accident claims in one period of insurance?” The measured simulator returned the sum-insured rule and cited page 1. Open the cited source PDF page and show the relevant wording. Then ask about Bitcoin to show abstention. Use live mode to demonstrate language-model generation. Explain whether the live provider is local or external.
+3. Copy a `request_id` from Swagger. In Grafana Explore, choose Loki and run `{service=~"gateway|embedding|retrieval|generation"} | json | request_id="PASTE_ID"`. Compare service times and retrieved document IDs with the response. The generation leg may be absent when retrieval returns zero chunks.
+4. Scale embedding and generation to two instances. Repeat the same question and compare the `instances` fields. Find a replica name with `docker compose ps embedding`, then run `docker stop CONTAINER_NAME`. After health checks converge, repeat the request and inspect which replica served it.
+5. Stop one Qdrant node using `docker compose stop qdrant-3`. Ask a question that retrieved evidence before the failure. Show the returned citations. Restart with `docker compose start qdrant-3`. Leave existing volumes in place.
+6. Upload the baseline corpus twice with `python -m tools.dataset`. Show duplicate outcomes, then issue queries while indexing a different collection or new policy PDF. Upload a deliberately invalid PDF and show 422, a structured ingestion error and continued online responses.
+7. To test provider outage, point `LLM_BASE_URL` to `http://127.0.0.1:1/v1` temporarily in live mode and re-create generation. Query a scenario known to have context. Show HTTP 503 and bounded retry logs. Restore the URL and re-create generation.
+8. Present the experimental tables and graph. Describe the fixed simulated delay, the one-host setup, the measured HTTP error denominator, and the limits of the keyword quality rubric. Show a cross-document question and explain the work still required for dependable results.
+9. Report the GitHub repository URL and monitoring URL you verified for the examiner. Record the exact provider quota shown on your account and the date you retrieved it.

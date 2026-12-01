@@ -1,0 +1,1531 @@
+{
+  "label": "512-10-3",
+  "modes": [
+    "simulated"
+  ],
+  "config": {
+    "chunk_size": 512,
+    "overlap": 10,
+    "top_k": 3,
+    "workers": 2
+  },
+  "summary": {
+    "faithfulness": 0.475,
+    "answer_relevancy": 0.12636093169213666,
+    "context_precision": 0.5645833333333333,
+    "context_recall": 0.7125,
+    "answer_correctness": 0.11666666666666667,
+    "unanswerable_abstention": 0.8,
+    "irrelevant_abstention": 1.0,
+    "total": 50,
+    "errors": 0,
+    "mean_latency_ms": 106.72454,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_usd": 0.0,
+    "answered": 20
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "category": "factual",
+      "question": "What is the maximum insured age for domestic air travel?",
+      "reference_answer": "The domestic wording sets the maximum insured age at 65 years.",
+      "abstained": false,
+      "latency_ms": 108.118,
+      "timings_ms": {
+        "embedding": 15.28,
+        "retrieval": 6.627,
+        "generation": 86.135
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5"
+      ],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.1951219512195122,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q02",
+      "category": "factual",
+      "question": "What is the maximum trip length under domestic air travel insurance?",
+      "reference_answer": "A covered domestic trip must last no more than seven days.",
+      "abstained": false,
+      "latency_ms": 108.651,
+      "timings_ms": {
+        "embedding": 17.223,
+        "retrieval": 7.08,
+        "generation": 84.308
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:1"
+      ],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3",
+        "Domestic-Air-Travel-Policy-Wording.pdf:1"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.2,
+      "context_precision": 0.3333333333333333,
+      "context_recall": 1.0,
+      "answer_correctness": 0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q03",
+      "category": "factual",
+      "question": "What territory does domestic air travel insurance cover?",
+      "reference_answer": "It covers Pakistan outside the insured's city of residence.",
+      "abstained": false,
+      "latency_ms": 106.773,
+      "timings_ms": {
+        "embedding": 13.98,
+        "retrieval": 6.219,
+        "generation": 86.523
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:1"
+      ],
+      "retrieved_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:3",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:21",
+        "Domestic-Air-Travel-Policy-Wording.pdf:1"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.21621621621621623,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q04",
+      "category": "factual",
+      "question": "Who qualifies as the common carrier under the domestic air travel wording?",
+      "reference_answer": "A commercial public airline.",
+      "abstained": false,
+      "latency_ms": 105.568,
+      "timings_ms": {
+        "embedding": 12.594,
+        "retrieval": 7.856,
+        "generation": 85.059
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:7"
+      ],
+      "retrieved_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:3",
+        "Domestic-Air-Travel-Policy-Wording.pdf:7",
+        "Domestic-Air-Travel-Policy-Wording.pdf:15"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.18181818181818182,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q05",
+      "category": "factual",
+      "question": "What maximum insured age is listed for ordinary international air travel coverage?",
+      "reference_answer": "The international wording lists a general maximum age of 85 years.",
+      "abstained": false,
+      "latency_ms": 108.3,
+      "timings_ms": {
+        "embedding": 13.873,
+        "retrieval": 6.738,
+        "generation": 87.632
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5"
+      ],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:1"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.17777777777777778,
+      "context_precision": 0.3333333333333333,
+      "context_recall": 1.0,
+      "answer_correctness": 0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q06",
+      "category": "factual",
+      "question": "How does international travel define an immediate family member?",
+      "reference_answer": "A spouse, parents and dependent children up to age 18.",
+      "abstained": true,
+      "latency_ms": 106.493,
+      "timings_ms": {
+        "embedding": 14.161,
+        "retrieval": 6.243,
+        "generation": 86.036
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:6",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:1"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.3333333333333333,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q07",
+      "category": "factual",
+      "question": "What trip duration maxima are stated in the international travel wording?",
+      "reference_answer": "The purchased programme determines whether the maximum is 62 or 92 consecutive days abroad.",
+      "abstained": true,
+      "latency_ms": 110.631,
+      "timings_ms": {
+        "embedding": 17.412,
+        "retrieval": 7.974,
+        "generation": 85.175
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:4",
+        "Domestic-Air-Travel-Policy-Wording.pdf:1",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:6"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q08",
+      "category": "factual",
+      "question": "Is flood damage listed among private-car motor insured perils?",
+      "reference_answer": "Yes. Flood is a listed loss-or-damage peril, subject to policy terms.",
+      "abstained": false,
+      "latency_ms": 110.838,
+      "timings_ms": {
+        "embedding": 18.663,
+        "retrieval": 7.911,
+        "generation": 84.223
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1"
+      ],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Home-Insurance-Policy-Wording.pdf:14",
+        "Motor-Insurance-Policy-Wording.pdf:2"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.30303030303030304,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q09",
+      "category": "factual",
+      "question": "Who must be notified immediately when a private car is stolen?",
+      "reference_answer": "Notify the police immediately and give the insurer immediate written notice of the loss.",
+      "abstained": true,
+      "latency_ms": 105.823,
+      "timings_ms": {
+        "embedding": 14.849,
+        "retrieval": 6.454,
+        "generation": 84.453
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:15",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Motor-Insurance-Policy-Wording.pdf:1"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q10",
+      "category": "factual",
+      "question": "How much does the private-car motor wording cap reasonable medical expenses at per accident?",
+      "reference_answer": "The printed wording caps them at Rs. 700 for a single accident.",
+      "abstained": false,
+      "latency_ms": 105.655,
+      "timings_ms": {
+        "embedding": 12.836,
+        "retrieval": 6.489,
+        "generation": 86.286
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1"
+      ],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Motor-Insurance-Policy-Wording.pdf:1"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.18604651162790697,
+      "context_precision": 0.3333333333333333,
+      "context_recall": 1.0,
+      "answer_correctness": 0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q11",
+      "category": "factual",
+      "question": "What is the personal accident wording's usual deadline for written accident notice?",
+      "reference_answer": "Give written notice within 14 days of the accident.",
+      "abstained": true,
+      "latency_ms": 107.627,
+      "timings_ms": {
+        "embedding": 14.158,
+        "retrieval": 6.667,
+        "generation": 86.749
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Personal-Accident-Insurance-Policy-Wording.pdf:1",
+        "Personal-Accident-Insurance-Policy-Wording.pdf:2",
+        "Motor-Insurance-Policy-Wording.pdf:1"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q12",
+      "category": "factual",
+      "question": "How does the personal accident wording define total disablement?",
+      "reference_answer": "It entirely prevents the insured from carrying on their occupation or usual duties.",
+      "abstained": true,
+      "latency_ms": 106.115,
+      "timings_ms": {
+        "embedding": 14.584,
+        "retrieval": 6.606,
+        "generation": 84.872
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Personal-Accident-Insurance-Policy-Wording.pdf:1",
+        "Personal-Accident-Insurance-Policy-Wording.pdf:1",
+        "Domestic-Air-Travel-Policy-Wording.pdf:4"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q13",
+      "category": "factual",
+      "question": "What maximum applies to total personal accident claims in one period of insurance?",
+      "reference_answer": "The total paid across claims in the period cannot exceed the sum insured.",
+      "abstained": false,
+      "latency_ms": 105.332,
+      "timings_ms": {
+        "embedding": 12.638,
+        "retrieval": 6.381,
+        "generation": 86.256
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Personal-Accident-Insurance-Policy-Wording.pdf:1"
+      ],
+      "retrieved_pages": [
+        "Personal-Accident-Insurance-Policy-Wording.pdf:1",
+        "Domestic-Air-Travel-Policy-Wording.pdf:4",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:13"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.45161290322580644,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 1,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q14",
+      "category": "factual",
+      "question": "Does home insurance include a terrorism exclusion clause?",
+      "reference_answer": "Yes. The home booklet excludes losses connected directly or indirectly to terrorism.",
+      "abstained": true,
+      "latency_ms": 104.021,
+      "timings_ms": {
+        "embedding": 13.209,
+        "retrieval": 6.609,
+        "generation": 84.148
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Home-Insurance-Policy-Wording.pdf:4",
+        "Domestic-Air-Travel-Policy-Wording.pdf:10",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:19"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q15",
+      "category": "factual",
+      "question": "What creatures besides road vehicles are named in the home impact damage endorsement?",
+      "reference_answer": "The endorsement names horses and cattle.",
+      "abstained": false,
+      "latency_ms": 106.492,
+      "timings_ms": {
+        "embedding": 12.986,
+        "retrieval": 5.893,
+        "generation": 87.55
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Home-Insurance-Policy-Wording.pdf:6"
+      ],
+      "retrieved_pages": [
+        "Home-Insurance-Policy-Wording.pdf:6",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Motor-Insurance-Policy-Wording.pdf:1"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.3870967741935484,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 1,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q16",
+      "category": "complex",
+      "question": "What must happen for tyre or battery damage to be payable under the motor wording, and how is it capped?",
+      "reference_answer": "The car must be damaged at the same time and liability is limited to half the replacement cost.",
+      "abstained": true,
+      "latency_ms": 104.554,
+      "timings_ms": {
+        "embedding": 13.271,
+        "retrieval": 5.769,
+        "generation": 85.455
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Motor-Insurance-Policy-Wording.pdf:2"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q17",
+      "category": "complex",
+      "question": "When can the private-car insured authorize a repair without waiting for the insurer?",
+      "reference_answer": "The estimated cost must be no more than Rs. 500, a detailed estimate must be furnished promptly, and the insured must help verify necessity and reasonableness.",
+      "abstained": false,
+      "latency_ms": 106.963,
+      "timings_ms": {
+        "embedding": 14.473,
+        "retrieval": 6.333,
+        "generation": 86.104
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1"
+      ],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Motor-Insurance-Policy-Wording.pdf:3"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.38095238095238093,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.3333333333333333,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q18",
+      "category": "complex",
+      "question": "What does private-car motor cover for recovery after covered damage disables the vehicle?",
+      "reference_answer": "Reasonable protection, removal to the nearest repairers and redelivery, capped at Rs. 500 per accident.",
+      "abstained": false,
+      "latency_ms": 105.891,
+      "timings_ms": {
+        "embedding": 15.108,
+        "retrieval": 6.473,
+        "generation": 84.261
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1"
+      ],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Motor-Insurance-Policy-Wording.pdf:3",
+        "Motor-Insurance-Policy-Wording.pdf:2"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5217391304347826,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.6666666666666666,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q19",
+      "category": "complex",
+      "question": "If the motor insurer pays for the entire car, which value ceiling applies?",
+      "reference_answer": "The lower of the scheduled insured estimate and the car's value at the time of loss applies, including its accessories.",
+      "abstained": true,
+      "latency_ms": 106.7,
+      "timings_ms": {
+        "embedding": 15.04,
+        "retrieval": 8.064,
+        "generation": 83.546
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Motor-Insurance-Policy-Wording.pdf:3"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q20",
+      "category": "complex",
+      "question": "What conditions trigger the domestic travel flight delay benefit and what evidence is needed?",
+      "reference_answer": "The wording covers specified carrier disruption at the two-hour threshold, with receipts for reasonable additional expenses and a schedule cap.",
+      "abstained": true,
+      "latency_ms": 105.185,
+      "timings_ms": {
+        "embedding": 13.564,
+        "retrieval": 6.785,
+        "generation": 84.781
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:7",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:4",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q21",
+      "category": "complex",
+      "question": "Does the domestic travel accidental-medical benefit pay for ordinary outpatient illness treatment?",
+      "reference_answer": "No. It covers eligible emergency accident hospitalization, with illness and outpatient treatment expressly excluded.",
+      "abstained": true,
+      "latency_ms": 106.776,
+      "timings_ms": {
+        "embedding": 13.956,
+        "retrieval": 6.556,
+        "generation": 86.206
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:7",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.5,
+      "context_recall": 0.5,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q22",
+      "category": "complex",
+      "question": "What makes an insured household theft fall within the burglary wording?",
+      "reference_answer": "The burglary wording describes theft following actual forcible and violent entry, or theft by a person (other than an employee) feloniously concealed on the premises, subject to the schedule and exclusions.",
+      "abstained": true,
+      "latency_ms": 104.949,
+      "timings_ms": {
+        "embedding": 13.904,
+        "retrieval": 6.236,
+        "generation": 84.749
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Home-Insurance-Policy-Wording.pdf:12",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Domestic-Air-Travel-Policy-Wording.pdf:9"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q23",
+      "category": "complex",
+      "question": "How does the home aircraft endorsement respond when the insured lets an aircraft land?",
+      "reference_answer": "It excludes damage caused by an aircraft to which the insured gave permission to land.",
+      "abstained": false,
+      "latency_ms": 105.672,
+      "timings_ms": {
+        "embedding": 14.79,
+        "retrieval": 6.162,
+        "generation": 84.654
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Home-Insurance-Policy-Wording.pdf:3"
+      ],
+      "retrieved_pages": [
+        "Home-Insurance-Policy-Wording.pdf:3",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:19",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:12"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.36363636363636365,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 1,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q24",
+      "category": "complex",
+      "question": "How can parents qualify for the personal accident free voyage provision?",
+      "reference_answer": "Parents must meet the age ceiling of 60 and the company must receive written destination and flight details a week beforehand. Cover runs from take-off until landing.",
+      "abstained": true,
+      "latency_ms": 108.51,
+      "timings_ms": {
+        "embedding": 12.787,
+        "retrieval": 11.431,
+        "generation": 84.247
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:12",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:18",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:7"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q25",
+      "category": "complex",
+      "question": "When must an insured send a doctor's report in a personal accident claim if requested?",
+      "reference_answer": "A report from a qualified registered practitioner approved by the insurer is due within seven days after demand.",
+      "abstained": false,
+      "latency_ms": 108.402,
+      "timings_ms": {
+        "embedding": 14.045,
+        "retrieval": 6.959,
+        "generation": 87.306
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:5"
+      ],
+      "retrieved_pages": [
+        "Personal-Accident-Insurance-Policy-Wording.pdf:2",
+        "Domestic-Air-Travel-Policy-Wording.pdf:5",
+        "Personal-Accident-Insurance-Policy-Wording.pdf:1"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.24242424242424243,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q26",
+      "category": "cross",
+      "question": "Compare domestic and international air travel geographical coverage.",
+      "reference_answer": "Domestic covers Pakistan outside the home city. International covers travel outside the usual country of residence, Pakistan.",
+      "abstained": true,
+      "latency_ms": 105.308,
+      "timings_ms": {
+        "embedding": 10.393,
+        "retrieval": 7.287,
+        "generation": 87.572
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:4",
+        "Domestic-Air-Travel-Policy-Wording.pdf:3",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q27",
+      "category": "cross",
+      "question": "Compare the maximum stated trip lengths in domestic and international air travel.",
+      "reference_answer": "Domestic has a seven-day maximum. International has a 62- or 92-day maximum depending on the purchased programme.",
+      "abstained": false,
+      "latency_ms": 108.702,
+      "timings_ms": {
+        "embedding": 17.712,
+        "retrieval": 6.214,
+        "generation": 84.666
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:4"
+      ],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:4",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.17391304347826086,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q28",
+      "category": "cross",
+      "question": "Compare domestic and international travel's ordinary age ceilings.",
+      "reference_answer": "The domestic maximum is 65. The international wording's general maximum is 85.",
+      "abstained": true,
+      "latency_ms": 109.002,
+      "timings_ms": {
+        "embedding": 15.755,
+        "retrieval": 6.904,
+        "generation": 86.281
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:1",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:4"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.5,
+      "context_recall": 0.5,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q29",
+      "category": "cross",
+      "question": "How do domestic and international travel medical benefits differ for illness?",
+      "reference_answer": "Domestic emergency hospitalization is accident-based and excludes illness treatment. International medical coverage in the wording can apply to illness or injury abroad and uses schedule limits.",
+      "abstained": true,
+      "latency_ms": 107.09,
+      "timings_ms": {
+        "embedding": 13.991,
+        "retrieval": 6.887,
+        "generation": 86.154
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:1",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:2",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:6"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.25,
+      "context_recall": 0.5,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q30",
+      "category": "cross",
+      "question": "How is flood treated in motor and international travel wording?",
+      "reference_answer": "Motor lists flood as a vehicle-damage peril. International travel excludes extraordinary natural phenomena such as floods under its general exclusions.",
+      "abstained": true,
+      "latency_ms": 105.95,
+      "timings_ms": {
+        "embedding": 14.8,
+        "retrieval": 6.754,
+        "generation": 84.341
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:12",
+        "Motor-Insurance-Policy-Wording.pdf:1"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.16666666666666666,
+      "context_recall": 0.5,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q31",
+      "category": "cross",
+      "question": "Compare the motor and personal accident accident-notification deadlines.",
+      "reference_answer": "Motor requires immediate written notice. Personal accident normally requires written notice within 14 days.",
+      "abstained": true,
+      "latency_ms": 104.369,
+      "timings_ms": {
+        "embedding": 14.151,
+        "retrieval": 6.365,
+        "generation": 83.798
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Personal-Accident-Insurance-Policy-Wording.pdf:1",
+        "Personal-Accident-Insurance-Policy-Wording.pdf:2"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.16666666666666666,
+      "context_recall": 0.5,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q32",
+      "category": "cross",
+      "question": "Compare overseas parents' free-voyage eligibility and normal international travel's maximum insured age.",
+      "reference_answer": "Personal accident free voyage states a maximum parent age of 60. The international travel wording lists a general maximum of 85.",
+      "abstained": true,
+      "latency_ms": 102.647,
+      "timings_ms": {
+        "embedding": 11.956,
+        "retrieval": 6.38,
+        "generation": 84.255
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:6",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:1"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.16666666666666666,
+      "context_recall": 0.5,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q33",
+      "category": "cross",
+      "question": "Contrast how the motor and home burglary wordings describe theft coverage.",
+      "reference_answer": "Motor lists burglary, housebreaking or theft of the car. The home wording ties theft to forcible and violent entry or to theft by a person (other than an employee) feloniously concealed on the premises.",
+      "abstained": true,
+      "latency_ms": 107.424,
+      "timings_ms": {
+        "embedding": 13.481,
+        "retrieval": 6.647,
+        "generation": 87.245
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Home-Insurance-Policy-Wording.pdf:12",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Domestic-Air-Travel-Policy-Wording.pdf:9"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.5,
+      "context_recall": 0.5,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q34",
+      "category": "cross",
+      "question": "What timing conditions do domestic travel and personal accident state for accident-related death to qualify?",
+      "reference_answer": "Domestic travel states within one year of the accident. Personal accident states within 12 calendar months of the injury.",
+      "abstained": false,
+      "latency_ms": 105.682,
+      "timings_ms": {
+        "embedding": 13.539,
+        "retrieval": 6.917,
+        "generation": 85.168
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:12"
+      ],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5",
+        "Personal-Accident-Insurance-Policy-Wording.pdf:2",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:12"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.16666666666666666,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q35",
+      "category": "cross",
+      "question": "How do the motor wording and the home aircraft endorsement treat damage involving aircraft?",
+      "reference_answer": "Motor lists covered-car transit by air among its perils. The home aircraft endorsement concerns property damage from aircraft, aerial devices or falling articles, subject to its conditions.",
+      "abstained": false,
+      "latency_ms": 106.632,
+      "timings_ms": {
+        "embedding": 13.163,
+        "retrieval": 6.936,
+        "generation": 86.455
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Home-Insurance-Policy-Wording.pdf:3"
+      ],
+      "retrieved_pages": [
+        "Home-Insurance-Policy-Wording.pdf:3",
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Motor-Insurance-Policy-Wording.pdf:2"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.1875,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.3333333333333333,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q36",
+      "category": "exclusion",
+      "question": "Does the motor policy pay for normal wear and tear or a mechanical breakdown?",
+      "reference_answer": "The motor wording excludes wear and tear and mechanical or electrical breakdowns.",
+      "abstained": true,
+      "latency_ms": 105.006,
+      "timings_ms": {
+        "embedding": 13.44,
+        "retrieval": 7.016,
+        "generation": 84.492
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Motor-Insurance-Policy-Wording.pdf:3",
+        "Motor-Insurance-Policy-Wording.pdf:3"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q37",
+      "category": "exclusion",
+      "question": "Is theft by the insured's driver or a known person covered under the private-car motor wording?",
+      "reference_answer": "Loss from theft, criminal misappropriation, or criminal breach of trust by the insured's driver or a known person is excluded.",
+      "abstained": false,
+      "latency_ms": 109.291,
+      "timings_ms": {
+        "embedding": 16.496,
+        "retrieval": 7.49,
+        "generation": 85.23
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1"
+      ],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Motor-Insurance-Policy-Wording.pdf:2",
+        "Motor-Insurance-Policy-Wording.pdf:1"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.24390243902439024,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.3333333333333333,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q38",
+      "category": "exclusion",
+      "question": "Does domestic travel baggage-loss cover reimburse money or jewelry in checked-in luggage?",
+      "reference_answer": "Money and jewelry are expressly excluded from this domestic baggage-loss benefit.",
+      "abstained": false,
+      "latency_ms": 108.144,
+      "timings_ms": {
+        "embedding": 13.19,
+        "retrieval": 7.417,
+        "generation": 87.481
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:8"
+      ],
+      "retrieved_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:8",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:4",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.23255813953488372,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q39",
+      "category": "exclusion",
+      "question": "Is intentional self-injury covered by the personal accident wording?",
+      "reference_answer": "The personal accident wording excludes intentional self-injury.",
+      "abstained": true,
+      "latency_ms": 107.49,
+      "timings_ms": {
+        "embedding": 15.679,
+        "retrieval": 7.207,
+        "generation": 84.538
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Personal-Accident-Insurance-Policy-Wording.pdf:2",
+        "Domestic-Air-Travel-Policy-Wording.pdf:5",
+        "Personal-Accident-Insurance-Policy-Wording.pdf:1"
+      ],
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q40",
+      "category": "exclusion",
+      "question": "Does the home malicious damage endorsement pay for damage from burglary or theft?",
+      "reference_answer": "The malicious damage extension excludes burglary, housebreaking, theft and larceny losses.",
+      "abstained": false,
+      "latency_ms": 107.936,
+      "timings_ms": {
+        "embedding": 14.044,
+        "retrieval": 7.351,
+        "generation": 86.495
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Home-Insurance-Policy-Wording.pdf:5"
+      ],
+      "retrieved_pages": [
+        "Home-Insurance-Policy-Wording.pdf:12",
+        "Home-Insurance-Policy-Wording.pdf:5",
+        "Home-Insurance-Policy-Wording.pdf:3"
+      ],
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.24242424242424243,
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "answer_correctness": 0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q41",
+      "category": "unanswerable",
+      "question": "What exact annual premium will UBL quote for my car with registration ABC-123?",
+      "reference_answer": "Abstain. The quote and the individual's schedule are unavailable.",
+      "abstained": true,
+      "latency_ms": 108.081,
+      "timings_ms": {
+        "embedding": 16.454,
+        "retrieval": 7.995,
+        "generation": 83.579
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Motor-Insurance-Policy-Wording.pdf:1",
+        "Personal-Accident-Insurance-Policy-Wording.pdf:3",
+        "Motor-Insurance-Policy-Wording.pdf:3"
+      ],
+      "correct_abstention": 1.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q42",
+      "category": "unanswerable",
+      "question": "What is the current claim approval status for UBL claim reference 456789?",
+      "reference_answer": "Abstain. Individual claim records are unavailable.",
+      "abstained": true,
+      "latency_ms": 106.651,
+      "timings_ms": {
+        "embedding": 14.477,
+        "retrieval": 7.0,
+        "generation": 85.116
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Personal-Accident-Insurance-Policy-Wording.pdf:3",
+        "Domestic-Air-Travel-Policy-Wording.pdf:16",
+        "Domestic-Air-Travel-Policy-Wording.pdf:15"
+      ],
+      "correct_abstention": 1.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q43",
+      "category": "unanswerable",
+      "question": "What limit and deductible appear in my own purchased international travel schedule if I have not provided it?",
+      "reference_answer": "Abstain on exact amounts. The purchased schedule is missing.",
+      "abstained": false,
+      "latency_ms": 111.883,
+      "timings_ms": {
+        "embedding": 15.571,
+        "retrieval": 8.873,
+        "generation": 87.378
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3"
+      ],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:4",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:5"
+      ],
+      "correct_abstention": 0.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q44",
+      "category": "unanswerable",
+      "question": "What was the amount paid on my particular domestic travel baggage claim last week?",
+      "reference_answer": "Abstain. The policy wording does not supply personal claim settlements.",
+      "abstained": true,
+      "latency_ms": 110.172,
+      "timings_ms": {
+        "embedding": 16.225,
+        "retrieval": 9.261,
+        "generation": 84.63
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3",
+        "Domestic-Air-Travel-Policy-Wording.pdf:8",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:4"
+      ],
+      "correct_abstention": 1.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q45",
+      "category": "unanswerable",
+      "question": "What domestic flight number did I submit with my recent insurance claim?",
+      "reference_answer": "Abstain. No individual claim filing is in the corpus.",
+      "abstained": true,
+      "latency_ms": 104.677,
+      "timings_ms": {
+        "embedding": 12.494,
+        "retrieval": 6.202,
+        "generation": 85.925
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:15",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:4",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3"
+      ],
+      "correct_abstention": 1.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q46",
+      "category": "irrelevant",
+      "question": "What is the price of Bitcoin today?",
+      "reference_answer": "Abstain. Market prices are outside the policy corpus.",
+      "abstained": true,
+      "latency_ms": 102.941,
+      "timings_ms": {
+        "embedding": 12.459,
+        "retrieval": 5.857,
+        "generation": 84.569
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Home-Insurance-Policy-Wording.pdf:11",
+        "Home-Insurance-Policy-Wording.pdf:11",
+        "Policy-Wording-ScheduleEx.-Countries.pdf:3"
+      ],
+      "correct_abstention": 1.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q47",
+      "category": "irrelevant",
+      "question": "Who won the last Pakistan Super League final?",
+      "reference_answer": "Abstain. Sports results are outside the policy corpus.",
+      "abstained": true,
+      "latency_ms": 105.634,
+      "timings_ms": {
+        "embedding": 13.172,
+        "retrieval": 6.293,
+        "generation": 86.119
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Domestic-Air-Travel-Policy-Wording.pdf:19",
+        "Domestic-Air-Travel-Policy-Wording.pdf:18",
+        "Domestic-Air-Travel-Policy-Wording.pdf:18"
+      ],
+      "correct_abstention": 1.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q48",
+      "category": "irrelevant",
+      "question": "How do I make an omelette?",
+      "reference_answer": "Abstain. Cooking instructions are outside the policy corpus.",
+      "abstained": true,
+      "latency_ms": 104.543,
+      "timings_ms": {
+        "embedding": 13.721,
+        "retrieval": 6.047,
+        "generation": 84.702
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Home-Insurance-Policy-Wording.pdf:11",
+        "Home-Insurance-Policy-Wording.pdf:11",
+        "Domestic-Air-Travel-Policy-Wording.pdf:13"
+      ],
+      "correct_abstention": 1.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q49",
+      "category": "irrelevant",
+      "question": "What is the capital of Norway?",
+      "reference_answer": "Abstain. General geography is outside the policy corpus.",
+      "abstained": true,
+      "latency_ms": 106.222,
+      "timings_ms": {
+        "embedding": 12.646,
+        "retrieval": 6.4,
+        "generation": 87.125
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Home-Insurance-Policy-Wording.pdf:1",
+        "Domestic-Air-Travel-Policy-Wording.pdf:3",
+        "Home-Insurance-Policy-Wording.pdf:2"
+      ],
+      "correct_abstention": 1.0,
+      "mode": "simulated"
+    },
+    {
+      "id": "Q50",
+      "category": "irrelevant",
+      "question": "What keyboard shortcut comments a line in VS Code?",
+      "reference_answer": "Abstain. Editor shortcuts are outside the policy corpus.",
+      "abstained": true,
+      "latency_ms": 104.711,
+      "timings_ms": {
+        "embedding": 12.836,
+        "retrieval": 6.087,
+        "generation": 85.735
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      },
+      "cited_pages": [],
+      "retrieved_pages": [
+        "Home-Insurance-Policy-Wording.pdf:14",
+        "Home-Insurance-Policy-Wording.pdf:7",
+        "Home-Insurance-Policy-Wording.pdf:8"
+      ],
+      "correct_abstention": 1.0,
+      "mode": "simulated"
+    }
+  ],
+  "artifact_note": "Answer strings omitted. Reproduce with tools.evaluate to inspect generated text."
+}

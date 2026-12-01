@@ -1,0 +1,150 @@
+{
+  "invalid_pdf": {
+    "status": 422
+  },
+  "duplicate_pdf": {
+    "status": 200,
+    "outcome": "duplicate",
+    "chunks": 22
+  },
+  "query_during_indexing": {
+    "status": 200,
+    "abstained": false,
+    "instances": {
+      "gateway": "gateway",
+      "embedding": "embedding-1",
+      "retrieval": "retrieval",
+      "generation": "generation-2"
+    },
+    "request_id": "9aee0f3b824e490bbcd7d0f33f016352",
+    "upload_in_flight": true
+  },
+  "parallel_indexing": {
+    "status": 200,
+    "outcome": "indexed",
+    "chunks": 42
+  },
+  "no_context": {
+    "status": 200,
+    "abstained": true,
+    "instances": {
+      "gateway": "gateway",
+      "embedding": "embedding-2",
+      "retrieval": "retrieval"
+    },
+    "request_id": "7eb6613123904e1588f79a8003556806"
+  },
+  "embedding_replica_down": [
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-1"
+      },
+      "request_id": "22db00e1699d400ca4dab428786958dd"
+    },
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-2"
+      },
+      "request_id": "f92087c3f169400c86c6094fe817ee93"
+    },
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-1"
+      },
+      "request_id": "5fc16be34355472ca9f0dbb31d3c69c5"
+    },
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-2"
+      },
+      "request_id": "b6c8515f1cdf4cc7b8c8ef990fbc0208"
+    }
+  ],
+  "initial_qdrant_peers": 3,
+  "baseline_collection": {
+    "status": "green",
+    "points_count": 22,
+    "settings": {
+      "vectors": {
+        "size": 384,
+        "distance": "Cosine"
+      },
+      "shard_number": 2,
+      "replication_factor": 3,
+      "write_consistency_factor": 2,
+      "on_disk_payload": true
+    }
+  },
+  "qdrant_node_down": [
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-1"
+      },
+      "request_id": "e86016b3f7a64fdebd4aef0f3aa58893"
+    },
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-2"
+      },
+      "request_id": "984db566039c4703b8c67cd2c22816a2"
+    },
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-1"
+      },
+      "request_id": "8eb8c2fda9dc40cab668f1b4aeada5a0"
+    },
+    {
+      "status": 200,
+      "abstained": false,
+      "instances": {
+        "gateway": "gateway",
+        "embedding": "embedding-2",
+        "retrieval": "retrieval",
+        "generation": "generation-2"
+      },
+      "request_id": "dd8fad6888f34a6d881c983730e49efa"
+    }
+  ],
+  "prometheus_exposition": {
+    "gateway": true,
+    "retrieval": true,
+    "qdrant": true
+  },
+  "scenario_note": "Independent simulator-mode repeat using only the domestic policy. The full-corpus failure run is reported separately."
+}

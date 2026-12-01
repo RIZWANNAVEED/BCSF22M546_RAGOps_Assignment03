@@ -1,0 +1,1297 @@
+[
+  {
+    "mode": "simulated",
+    "replicas": 1,
+    "users": 1,
+    "wall_s": 5.0629086949998054,
+    "total": 46,
+    "throughput_rps": 9.085686266756143,
+    "offered_completed_rps": 9.085686266756143,
+    "avg_ms": 110.04699528261781,
+    "p50_ms": 108.6394989999917,
+    "p95_ms": 118.27471599985984,
+    "p99_ms": 125.00896799997463,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 46
+    },
+    "observed_instances": {
+      "gateway": [
+        "gateway"
+      ],
+      "generation": [
+        "generation-1"
+      ],
+      "embedding": [
+        "embedding-1"
+      ],
+      "retrieval": [
+        "retrieval"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 10.5,
+        "rss_mib": 287.2861328125
+      },
+      "gateway": {
+        "cpu_pct": 5.75,
+        "rss_mib": 58.171875
+      },
+      "generation-1": {
+        "cpu_pct": 2.25,
+        "rss_mib": 57.5234375
+      },
+      "indexembed": {
+        "cpu_pct": 0.25,
+        "rss_mib": 473.33984375
+      },
+      "ingestion": {
+        "cpu_pct": 0.0,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 5.5,
+        "rss_mib": 48.94921875
+      },
+      "qdrant-1": {
+        "cpu_pct": 1.0,
+        "rss_mib": 520.283203125
+      },
+      "qdrant-2": {
+        "cpu_pct": 1.0,
+        "rss_mib": 526.0673828125
+      },
+      "qdrant-3": {
+        "cpu_pct": 1.0,
+        "rss_mib": 590.6044921875
+      },
+      "retrieval": {
+        "cpu_pct": 3.0,
+        "rss_mib": 57.6171875
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 1,
+    "users": 10,
+    "wall_s": 5.137643756999978,
+    "total": 386,
+    "throughput_rps": 75.13171762329368,
+    "offered_completed_rps": 75.13171762329368,
+    "avg_ms": 131.15475044560003,
+    "p50_ms": 119.71675800009507,
+    "p95_ms": 166.88699599990287,
+    "p99_ms": 189.5695750001778,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 386
+    },
+    "observed_instances": {
+      "gateway": [
+        "gateway"
+      ],
+      "generation": [
+        "generation-1"
+      ],
+      "embedding": [
+        "embedding-1"
+      ],
+      "retrieval": [
+        "retrieval"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 80.4,
+        "rss_mib": 288.822265625
+      },
+      "gateway": {
+        "cpu_pct": 38.45,
+        "rss_mib": 59.314453125
+      },
+      "generation-1": {
+        "cpu_pct": 13.5,
+        "rss_mib": 58.376953125
+      },
+      "indexembed": {
+        "cpu_pct": 0.0,
+        "rss_mib": 473.33984375
+      },
+      "ingestion": {
+        "cpu_pct": 0.0,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 38.925,
+        "rss_mib": 49.59765625
+      },
+      "qdrant-1": {
+        "cpu_pct": 4.5,
+        "rss_mib": 523.7099609375
+      },
+      "qdrant-2": {
+        "cpu_pct": 5.0,
+        "rss_mib": 528.833984375
+      },
+      "qdrant-3": {
+        "cpu_pct": 4.5,
+        "rss_mib": 594.0146484375
+      },
+      "retrieval": {
+        "cpu_pct": 22.0,
+        "rss_mib": 57.88671875
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 1,
+    "users": 25,
+    "wall_s": 5.198170737000055,
+    "total": 711,
+    "throughput_rps": 136.7788854912313,
+    "offered_completed_rps": 136.7788854912313,
+    "avg_ms": 179.8095820731357,
+    "p50_ms": 178.5541529998227,
+    "p95_ms": 238.3284029999686,
+    "p99_ms": 286.92446100012603,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 711
+    },
+    "observed_instances": {
+      "gateway": [
+        "gateway"
+      ],
+      "generation": [
+        "generation-1"
+      ],
+      "embedding": [
+        "embedding-1"
+      ],
+      "retrieval": [
+        "retrieval"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 156.3,
+        "rss_mib": 291.904296875
+      },
+      "gateway": {
+        "cpu_pct": 79.375,
+        "rss_mib": 61.8583984375
+      },
+      "generation-1": {
+        "cpu_pct": 24.975,
+        "rss_mib": 59.4814453125
+      },
+      "indexembed": {
+        "cpu_pct": 0.25,
+        "rss_mib": 473.33984375
+      },
+      "ingestion": {
+        "cpu_pct": 0.0,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 80.625,
+        "rss_mib": 50.62890625
+      },
+      "qdrant-1": {
+        "cpu_pct": 9.25,
+        "rss_mib": 529.078125
+      },
+      "qdrant-2": {
+        "cpu_pct": 8.75,
+        "rss_mib": 536.6669921875
+      },
+      "qdrant-3": {
+        "cpu_pct": 8.75,
+        "rss_mib": 599.99609375
+      },
+      "retrieval": {
+        "cpu_pct": 42.7,
+        "rss_mib": 58.75
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 1,
+    "users": 50,
+    "wall_s": 5.277288458999919,
+    "total": 673,
+    "throughput_rps": 127.52761294529235,
+    "offered_completed_rps": 127.52761294529235,
+    "avg_ms": 383.6520414739901,
+    "p50_ms": 358.150347999981,
+    "p95_ms": 618.6907090000204,
+    "p99_ms": 784.4359570001416,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 673
+    },
+    "observed_instances": {
+      "gateway": [
+        "gateway"
+      ],
+      "generation": [
+        "generation-1"
+      ],
+      "embedding": [
+        "embedding-1"
+      ],
+      "retrieval": [
+        "retrieval"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 136.82500000000002,
+        "rss_mib": 292.5947265625
+      },
+      "gateway": {
+        "cpu_pct": 79.875,
+        "rss_mib": 65.3134765625
+      },
+      "generation-1": {
+        "cpu_pct": 22.0,
+        "rss_mib": 60.095703125
+      },
+      "indexembed": {
+        "cpu_pct": 0.0,
+        "rss_mib": 473.33984375
+      },
+      "ingestion": {
+        "cpu_pct": 0.25,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 93.875,
+        "rss_mib": 52.396484375
+      },
+      "qdrant-1": {
+        "cpu_pct": 7.5,
+        "rss_mib": 532.1806640625
+      },
+      "qdrant-2": {
+        "cpu_pct": 7.0,
+        "rss_mib": 537.9599609375
+      },
+      "qdrant-3": {
+        "cpu_pct": 7.5,
+        "rss_mib": 603.6611328125
+      },
+      "retrieval": {
+        "cpu_pct": 39.45,
+        "rss_mib": 59.40625
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 1,
+    "users": 100,
+    "wall_s": 5.6188806229999955,
+    "total": 462,
+    "throughput_rps": 82.22278261418766,
+    "offered_completed_rps": 82.22278261418766,
+    "avg_ms": 1162.8398409134172,
+    "p50_ms": 967.16555099988,
+    "p95_ms": 2464.2230300000847,
+    "p99_ms": 3278.0655560000014,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 462
+    },
+    "observed_instances": {
+      "gateway": [
+        "gateway"
+      ],
+      "generation": [
+        "generation-1"
+      ],
+      "embedding": [
+        "embedding-1"
+      ],
+      "retrieval": [
+        "retrieval"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 90.375,
+        "rss_mib": 293.6455078125
+      },
+      "gateway": {
+        "cpu_pct": 53.45,
+        "rss_mib": 70.7578125
+      },
+      "generation-1": {
+        "cpu_pct": 12.5,
+        "rss_mib": 60.236328125
+      },
+      "indexembed": {
+        "cpu_pct": 0.25,
+        "rss_mib": 473.33984375
+      },
+      "ingestion": {
+        "cpu_pct": 0.0,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 95.875,
+        "rss_mib": 54.3671875
+      },
+      "qdrant-1": {
+        "cpu_pct": 5.5,
+        "rss_mib": 536.4189453125
+      },
+      "qdrant-2": {
+        "cpu_pct": 5.0,
+        "rss_mib": 541.060546875
+      },
+      "qdrant-3": {
+        "cpu_pct": 4.5,
+        "rss_mib": 604.841796875
+      },
+      "retrieval": {
+        "cpu_pct": 29.975,
+        "rss_mib": 60.60546875
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 2,
+    "users": 1,
+    "wall_s": 5.014253296999868,
+    "total": 45,
+    "throughput_rps": 8.974416993837234,
+    "offered_completed_rps": 8.974416993837234,
+    "avg_ms": 111.4109242666978,
+    "p50_ms": 109.92297100005999,
+    "p95_ms": 117.56106300003921,
+    "p99_ms": 136.07954200006134,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 45
+    },
+    "observed_instances": {
+      "embedding": [
+        "embedding-1",
+        "embedding-2"
+      ],
+      "retrieval": [
+        "retrieval"
+      ],
+      "generation": [
+        "generation-1",
+        "generation-2"
+      ],
+      "gateway": [
+        "gateway"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 4.5,
+        "rss_mib": 293.66015625
+      },
+      "embedding-2": {
+        "cpu_pct": 5.0,
+        "rss_mib": 287.390625
+      },
+      "gateway": {
+        "cpu_pct": 5.75,
+        "rss_mib": 72.0859375
+      },
+      "generation-1": {
+        "cpu_pct": 1.0,
+        "rss_mib": 61.1953125
+      },
+      "generation-2": {
+        "cpu_pct": 1.0,
+        "rss_mib": 56.7392578125
+      },
+      "indexembed": {
+        "cpu_pct": 0.25,
+        "rss_mib": 473.33984375
+      },
+      "ingestion": {
+        "cpu_pct": 0.25,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 7.5,
+        "rss_mib": 55.8671875
+      },
+      "qdrant-1": {
+        "cpu_pct": 1.25,
+        "rss_mib": 533.576171875
+      },
+      "qdrant-2": {
+        "cpu_pct": 0.75,
+        "rss_mib": 537.841796875
+      },
+      "qdrant-3": {
+        "cpu_pct": 1.0,
+        "rss_mib": 599.7529296875
+      },
+      "retrieval": {
+        "cpu_pct": 3.25,
+        "rss_mib": 60.62890625
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 2,
+    "users": 10,
+    "wall_s": 5.160773003000031,
+    "total": 400,
+    "throughput_rps": 77.5077686554852,
+    "offered_completed_rps": 77.5077686554852,
+    "avg_ms": 126.89068667749495,
+    "p50_ms": 115.16098900006,
+    "p95_ms": 160.800596999934,
+    "p99_ms": 168.65581400020346,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 400
+    },
+    "observed_instances": {
+      "embedding": [
+        "embedding-1",
+        "embedding-2"
+      ],
+      "retrieval": [
+        "retrieval"
+      ],
+      "generation": [
+        "generation-1",
+        "generation-2"
+      ],
+      "gateway": [
+        "gateway"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 40.425,
+        "rss_mib": 293.6669921875
+      },
+      "embedding-2": {
+        "cpu_pct": 40.175,
+        "rss_mib": 288.0
+      },
+      "gateway": {
+        "cpu_pct": 34.5,
+        "rss_mib": 72.0859375
+      },
+      "generation-1": {
+        "cpu_pct": 6.75,
+        "rss_mib": 61.19921875
+      },
+      "generation-2": {
+        "cpu_pct": 6.75,
+        "rss_mib": 57.455078125
+      },
+      "indexembed": {
+        "cpu_pct": 0.0,
+        "rss_mib": 473.33984375
+      },
+      "ingestion": {
+        "cpu_pct": 0.0,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 32.5,
+        "rss_mib": 55.8671875
+      },
+      "qdrant-1": {
+        "cpu_pct": 4.0,
+        "rss_mib": 532.169921875
+      },
+      "qdrant-2": {
+        "cpu_pct": 4.0,
+        "rss_mib": 538.34375
+      },
+      "qdrant-3": {
+        "cpu_pct": 4.0,
+        "rss_mib": 601.20703125
+      },
+      "retrieval": {
+        "cpu_pct": 18.5,
+        "rss_mib": 60.62890625
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 2,
+    "users": 25,
+    "wall_s": 5.116711832000192,
+    "total": 738,
+    "throughput_rps": 144.23325452578905,
+    "offered_completed_rps": 144.23325452578905,
+    "avg_ms": 171.43840747832297,
+    "p50_ms": 167.83056100007343,
+    "p95_ms": 227.8380190000462,
+    "p99_ms": 249.97167200012882,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 738
+    },
+    "observed_instances": {
+      "embedding": [
+        "embedding-1",
+        "embedding-2"
+      ],
+      "retrieval": [
+        "retrieval"
+      ],
+      "generation": [
+        "generation-1",
+        "generation-2"
+      ],
+      "gateway": [
+        "gateway"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 78.875,
+        "rss_mib": 293.6923828125
+      },
+      "embedding-2": {
+        "cpu_pct": 83.125,
+        "rss_mib": 291.576171875
+      },
+      "gateway": {
+        "cpu_pct": 73.15,
+        "rss_mib": 70.8583984375
+      },
+      "generation-1": {
+        "cpu_pct": 13.5,
+        "rss_mib": 61.19921875
+      },
+      "generation-2": {
+        "cpu_pct": 13.75,
+        "rss_mib": 58.1708984375
+      },
+      "indexembed": {
+        "cpu_pct": 0.25,
+        "rss_mib": 473.3359375
+      },
+      "ingestion": {
+        "cpu_pct": 0.0,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 77.9,
+        "rss_mib": 57.490234375
+      },
+      "qdrant-1": {
+        "cpu_pct": 7.5,
+        "rss_mib": 533.3115234375
+      },
+      "qdrant-2": {
+        "cpu_pct": 7.5,
+        "rss_mib": 542.2841796875
+      },
+      "qdrant-3": {
+        "cpu_pct": 7.25,
+        "rss_mib": 604.6748046875
+      },
+      "retrieval": {
+        "cpu_pct": 37.95,
+        "rss_mib": 60.62890625
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 2,
+    "users": 50,
+    "wall_s": 5.234498500999962,
+    "total": 757,
+    "throughput_rps": 144.61748338554077,
+    "offered_completed_rps": 144.61748338554077,
+    "avg_ms": 340.3143963183569,
+    "p50_ms": 330.7803039999726,
+    "p95_ms": 452.1992019999743,
+    "p99_ms": 525.1848739999332,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 757
+    },
+    "observed_instances": {
+      "embedding": [
+        "embedding-1",
+        "embedding-2"
+      ],
+      "retrieval": [
+        "retrieval"
+      ],
+      "generation": [
+        "generation-1",
+        "generation-2"
+      ],
+      "gateway": [
+        "gateway"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 78.5,
+        "rss_mib": 293.7353515625
+      },
+      "embedding-2": {
+        "cpu_pct": 80.97500000000001,
+        "rss_mib": 292.775390625
+      },
+      "gateway": {
+        "cpu_pct": 84.0,
+        "rss_mib": 70.44921875
+      },
+      "generation-1": {
+        "cpu_pct": 14.725,
+        "rss_mib": 61.19921875
+      },
+      "generation-2": {
+        "cpu_pct": 14.225,
+        "rss_mib": 58.5771484375
+      },
+      "indexembed": {
+        "cpu_pct": 0.0,
+        "rss_mib": 473.3359375
+      },
+      "ingestion": {
+        "cpu_pct": 0.0,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 93.5,
+        "rss_mib": 61.2666015625
+      },
+      "qdrant-1": {
+        "cpu_pct": 7.5,
+        "rss_mib": 536.6455078125
+      },
+      "qdrant-2": {
+        "cpu_pct": 7.5,
+        "rss_mib": 545.3798828125
+      },
+      "qdrant-3": {
+        "cpu_pct": 7.25,
+        "rss_mib": 608.208984375
+      },
+      "retrieval": {
+        "cpu_pct": 41.9,
+        "rss_mib": 60.62890625
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 2,
+    "users": 100,
+    "wall_s": 5.375818546999881,
+    "total": 521,
+    "throughput_rps": 96.91547351254219,
+    "offered_completed_rps": 96.91547351254219,
+    "avg_ms": 1006.011846573886,
+    "p50_ms": 881.8825199998628,
+    "p95_ms": 1966.779181999982,
+    "p99_ms": 2984.0906669999185,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 521
+    },
+    "observed_instances": {
+      "embedding": [
+        "embedding-1",
+        "embedding-2"
+      ],
+      "retrieval": [
+        "retrieval"
+      ],
+      "generation": [
+        "generation-1",
+        "generation-2"
+      ],
+      "gateway": [
+        "gateway"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 51.35,
+        "rss_mib": 293.7607421875
+      },
+      "embedding-2": {
+        "cpu_pct": 52.6,
+        "rss_mib": 293.0263671875
+      },
+      "gateway": {
+        "cpu_pct": 57.1,
+        "rss_mib": 71.06640625
+      },
+      "generation-1": {
+        "cpu_pct": 8.725,
+        "rss_mib": 61.19921875
+      },
+      "generation-2": {
+        "cpu_pct": 8.475,
+        "rss_mib": 58.67578125
+      },
+      "indexembed": {
+        "cpu_pct": 0.0,
+        "rss_mib": 473.3359375
+      },
+      "ingestion": {
+        "cpu_pct": 0.0,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 96.4,
+        "rss_mib": 62.712890625
+      },
+      "qdrant-1": {
+        "cpu_pct": 5.5,
+        "rss_mib": 535.7041015625
+      },
+      "qdrant-2": {
+        "cpu_pct": 5.25,
+        "rss_mib": 546.470703125
+      },
+      "qdrant-3": {
+        "cpu_pct": 5.0,
+        "rss_mib": 607.5048828125
+      },
+      "retrieval": {
+        "cpu_pct": 26.95,
+        "rss_mib": 60.75
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 4,
+    "users": 1,
+    "wall_s": 5.026893829000073,
+    "total": 43,
+    "throughput_rps": 8.553990090646765,
+    "offered_completed_rps": 8.553990090646765,
+    "avg_ms": 116.87423820931039,
+    "p50_ms": 114.84370400012267,
+    "p95_ms": 130.07812499995453,
+    "p99_ms": 148.05618599984882,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 43
+    },
+    "observed_instances": {
+      "embedding": [
+        "embedding-1",
+        "embedding-2",
+        "embedding-3",
+        "embedding-4"
+      ],
+      "generation": [
+        "generation-1",
+        "generation-2",
+        "generation-3",
+        "generation-4"
+      ],
+      "retrieval": [
+        "retrieval"
+      ],
+      "gateway": [
+        "gateway"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 2.75,
+        "rss_mib": 293.7685546875
+      },
+      "embedding-2": {
+        "cpu_pct": 2.25,
+        "rss_mib": 293.1025390625
+      },
+      "embedding-3": {
+        "cpu_pct": 2.25,
+        "rss_mib": 287.517578125
+      },
+      "embedding-4": {
+        "cpu_pct": 2.5,
+        "rss_mib": 287.3359375
+      },
+      "gateway": {
+        "cpu_pct": 5.75,
+        "rss_mib": 71.921875
+      },
+      "generation-1": {
+        "cpu_pct": 0.5,
+        "rss_mib": 61.19921875
+      },
+      "generation-2": {
+        "cpu_pct": 0.5,
+        "rss_mib": 59.3984375
+      },
+      "generation-3": {
+        "cpu_pct": 0.75,
+        "rss_mib": 56.71484375
+      },
+      "generation-4": {
+        "cpu_pct": 1.0,
+        "rss_mib": 56.4658203125
+      },
+      "indexembed": {
+        "cpu_pct": 0.25,
+        "rss_mib": 473.3349609375
+      },
+      "ingestion": {
+        "cpu_pct": 0.0,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 9.0,
+        "rss_mib": 63.3125
+      },
+      "qdrant-1": {
+        "cpu_pct": 1.25,
+        "rss_mib": 514.986328125
+      },
+      "qdrant-2": {
+        "cpu_pct": 1.0,
+        "rss_mib": 520.875
+      },
+      "qdrant-3": {
+        "cpu_pct": 1.0,
+        "rss_mib": 597.072265625
+      },
+      "retrieval": {
+        "cpu_pct": 2.75,
+        "rss_mib": 61.1640625
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 4,
+    "users": 10,
+    "wall_s": 5.148636088999865,
+    "total": 367,
+    "throughput_rps": 71.28101377840643,
+    "offered_completed_rps": 71.28101377840643,
+    "avg_ms": 138.47325253679097,
+    "p50_ms": 128.14678900008403,
+    "p95_ms": 180.5551520001245,
+    "p99_ms": 200.60547899993253,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 367
+    },
+    "observed_instances": {
+      "embedding": [
+        "embedding-1",
+        "embedding-2",
+        "embedding-3",
+        "embedding-4"
+      ],
+      "generation": [
+        "generation-1",
+        "generation-2",
+        "generation-3",
+        "generation-4"
+      ],
+      "retrieval": [
+        "retrieval"
+      ],
+      "gateway": [
+        "gateway"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 22.225,
+        "rss_mib": 293.765625
+      },
+      "embedding-2": {
+        "cpu_pct": 22.225,
+        "rss_mib": 293.1298828125
+      },
+      "embedding-3": {
+        "cpu_pct": 21.95,
+        "rss_mib": 287.7880859375
+      },
+      "embedding-4": {
+        "cpu_pct": 21.725,
+        "rss_mib": 287.5771484375
+      },
+      "gateway": {
+        "cpu_pct": 41.4,
+        "rss_mib": 71.921875
+      },
+      "generation-1": {
+        "cpu_pct": 4.5,
+        "rss_mib": 61.19921875
+      },
+      "generation-2": {
+        "cpu_pct": 4.5,
+        "rss_mib": 59.3984375
+      },
+      "generation-3": {
+        "cpu_pct": 4.5,
+        "rss_mib": 57.0244140625
+      },
+      "generation-4": {
+        "cpu_pct": 4.5,
+        "rss_mib": 56.861328125
+      },
+      "indexembed": {
+        "cpu_pct": 0.0,
+        "rss_mib": 473.33203125
+      },
+      "ingestion": {
+        "cpu_pct": 0.0,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 40.9,
+        "rss_mib": 63.3125
+      },
+      "qdrant-1": {
+        "cpu_pct": 4.75,
+        "rss_mib": 452.330078125
+      },
+      "qdrant-2": {
+        "cpu_pct": 5.0,
+        "rss_mib": 456.3330078125
+      },
+      "qdrant-3": {
+        "cpu_pct": 4.5,
+        "rss_mib": 559.6513671875
+      },
+      "retrieval": {
+        "cpu_pct": 21.975,
+        "rss_mib": 61.1640625
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 4,
+    "users": 25,
+    "wall_s": 5.170522240000082,
+    "total": 668,
+    "throughput_rps": 129.19391291506938,
+    "offered_completed_rps": 129.19391291506938,
+    "avg_ms": 190.87979470808392,
+    "p50_ms": 187.77027500004806,
+    "p95_ms": 258.8538710001558,
+    "p99_ms": 341.387265000094,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 668
+    },
+    "observed_instances": {
+      "embedding": [
+        "embedding-1",
+        "embedding-2",
+        "embedding-3",
+        "embedding-4"
+      ],
+      "generation": [
+        "generation-1",
+        "generation-2",
+        "generation-3",
+        "generation-4"
+      ],
+      "retrieval": [
+        "retrieval"
+      ],
+      "gateway": [
+        "gateway"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 36.15,
+        "rss_mib": 293.767578125
+      },
+      "embedding-2": {
+        "cpu_pct": 37.125,
+        "rss_mib": 293.185546875
+      },
+      "embedding-3": {
+        "cpu_pct": 36.4,
+        "rss_mib": 288.3046875
+      },
+      "embedding-4": {
+        "cpu_pct": 37.125,
+        "rss_mib": 287.7841796875
+      },
+      "gateway": {
+        "cpu_pct": 68.55,
+        "rss_mib": 71.921875
+      },
+      "generation-1": {
+        "cpu_pct": 6.475,
+        "rss_mib": 61.19921875
+      },
+      "generation-2": {
+        "cpu_pct": 7.475,
+        "rss_mib": 59.3984375
+      },
+      "generation-3": {
+        "cpu_pct": 7.75,
+        "rss_mib": 57.513671875
+      },
+      "generation-4": {
+        "cpu_pct": 6.725,
+        "rss_mib": 57.34765625
+      },
+      "indexembed": {
+        "cpu_pct": 0.25,
+        "rss_mib": 473.33203125
+      },
+      "ingestion": {
+        "cpu_pct": 0.25,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 71.30000000000001,
+        "rss_mib": 64.3134765625
+      },
+      "qdrant-1": {
+        "cpu_pct": 9.725,
+        "rss_mib": 452.7275390625
+      },
+      "qdrant-2": {
+        "cpu_pct": 9.225,
+        "rss_mib": 459.84375
+      },
+      "qdrant-3": {
+        "cpu_pct": 9.475,
+        "rss_mib": 563.466796875
+      },
+      "retrieval": {
+        "cpu_pct": 36.425,
+        "rss_mib": 61.1640625
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 4,
+    "users": 50,
+    "wall_s": 5.247081227000081,
+    "total": 730,
+    "throughput_rps": 139.12496651349986,
+    "offered_completed_rps": 139.12496651349986,
+    "avg_ms": 349.62957139041026,
+    "p50_ms": 339.73720999983925,
+    "p95_ms": 492.34232099979636,
+    "p99_ms": 564.3451729999924,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 730
+    },
+    "observed_instances": {
+      "embedding": [
+        "embedding-1",
+        "embedding-2",
+        "embedding-3",
+        "embedding-4"
+      ],
+      "generation": [
+        "generation-1",
+        "generation-2",
+        "generation-3",
+        "generation-4"
+      ],
+      "retrieval": [
+        "retrieval"
+      ],
+      "gateway": [
+        "gateway"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 42.7,
+        "rss_mib": 293.775390625
+      },
+      "embedding-2": {
+        "cpu_pct": 42.7,
+        "rss_mib": 293.2783203125
+      },
+      "embedding-3": {
+        "cpu_pct": 41.7,
+        "rss_mib": 289.1015625
+      },
+      "embedding-4": {
+        "cpu_pct": 41.7,
+        "rss_mib": 288.6767578125
+      },
+      "gateway": {
+        "cpu_pct": 75.625,
+        "rss_mib": 69.505859375
+      },
+      "generation-1": {
+        "cpu_pct": 7.0,
+        "rss_mib": 61.19921875
+      },
+      "generation-2": {
+        "cpu_pct": 7.75,
+        "rss_mib": 59.3984375
+      },
+      "generation-3": {
+        "cpu_pct": 7.25,
+        "rss_mib": 57.8974609375
+      },
+      "generation-4": {
+        "cpu_pct": 7.25,
+        "rss_mib": 57.740234375
+      },
+      "indexembed": {
+        "cpu_pct": 0.0,
+        "rss_mib": 473.33203125
+      },
+      "ingestion": {
+        "cpu_pct": 0.0,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 95.35000000000001,
+        "rss_mib": 66.8291015625
+      },
+      "qdrant-1": {
+        "cpu_pct": 8.25,
+        "rss_mib": 454.7578125
+      },
+      "qdrant-2": {
+        "cpu_pct": 7.75,
+        "rss_mib": 464.572265625
+      },
+      "qdrant-3": {
+        "cpu_pct": 7.75,
+        "rss_mib": 566.5029296875
+      },
+      "retrieval": {
+        "cpu_pct": 41.45,
+        "rss_mib": 61.1640625
+      }
+    }
+  },
+  {
+    "mode": "simulated",
+    "replicas": 4,
+    "users": 100,
+    "wall_s": 5.457026306999978,
+    "total": 561,
+    "throughput_rps": 102.80324272587426,
+    "offered_completed_rps": 102.80324272587426,
+    "avg_ms": 940.6663060623853,
+    "p50_ms": 869.199313000081,
+    "p95_ms": 1647.583331000078,
+    "p99_ms": 1976.8859729999804,
+    "error_rate": 0.0,
+    "statuses": {
+      "200": 561
+    },
+    "observed_instances": {
+      "embedding": [
+        "embedding-1",
+        "embedding-2",
+        "embedding-3",
+        "embedding-4"
+      ],
+      "generation": [
+        "generation-1",
+        "generation-2",
+        "generation-3",
+        "generation-4"
+      ],
+      "retrieval": [
+        "retrieval"
+      ],
+      "gateway": [
+        "gateway"
+      ]
+    },
+    "process_resources": {
+      "embedding-1": {
+        "cpu_pct": 31.674999999999997,
+        "rss_mib": 293.78125
+      },
+      "embedding-2": {
+        "cpu_pct": 31.424999999999997,
+        "rss_mib": 293.357421875
+      },
+      "embedding-3": {
+        "cpu_pct": 30.7,
+        "rss_mib": 289.2333984375
+      },
+      "embedding-4": {
+        "cpu_pct": 30.95,
+        "rss_mib": 289.568359375
+      },
+      "gateway": {
+        "cpu_pct": 79.1,
+        "rss_mib": 70.7236328125
+      },
+      "generation-1": {
+        "cpu_pct": 5.5,
+        "rss_mib": 61.19921875
+      },
+      "generation-2": {
+        "cpu_pct": 5.5,
+        "rss_mib": 59.4013671875
+      },
+      "generation-3": {
+        "cpu_pct": 5.5,
+        "rss_mib": 57.9892578125
+      },
+      "generation-4": {
+        "cpu_pct": 5.5,
+        "rss_mib": 57.8369140625
+      },
+      "indexembed": {
+        "cpu_pct": 0.25,
+        "rss_mib": 473.33203125
+      },
+      "ingestion": {
+        "cpu_pct": 0.25,
+        "rss_mib": 89.734375
+      },
+      "proxy": {
+        "cpu_pct": 88.6,
+        "rss_mib": 67.302734375
+      },
+      "qdrant-1": {
+        "cpu_pct": 6.25,
+        "rss_mib": 455.7626953125
+      },
+      "qdrant-2": {
+        "cpu_pct": 6.0,
+        "rss_mib": 463.177734375
+      },
+      "qdrant-3": {
+        "cpu_pct": 6.0,
+        "rss_mib": 567.2802734375
+      },
+      "retrieval": {
+        "cpu_pct": 35.4,
+        "rss_mib": 62.546875
+      }
+    }
+  }
+]

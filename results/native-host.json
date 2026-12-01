@@ -1,0 +1,10 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cpu_count": 9,
+  "process_cpu_affinity": 9,
+  "visible_memory_gib": 9.73,
+  "python": "3.12.14",
+  "backend": "native Linux processes; FastAPI and 3 Qdrant nodes",
+  "llm_simulation_fixed_delay_ms": 80,
+  "scenario_seconds": 5
+}
