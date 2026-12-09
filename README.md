@@ -25,7 +25,7 @@ docker compose ps
 py -3.12 -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-tools.txt
 .venv\Scripts\python.exe -m tools.dataset
-.venv\Scripts\python.exe -m tools.smoke
+.venv\Scripts\python.exe -m tools.smoke --url http://127.0.0.1:18000
 ```
 
 Allow time for downloads and cluster startup. Start ingestion once the three Qdrant containers are healthy. On macOS/Linux replace the Python setup with `python3.12 -m venv .venv` and use `.venv/bin/python`. Use `cp .env.example .env` and an editor of your choice.
@@ -36,9 +36,9 @@ The five PDFs are downloaded from their publisher and verified against SHA-256 e
 
 | Endpoint | Purpose |
 |---|---|
-| `http://localhost:8000/docs` | Swagger UI for the query gateway |
-| `POST http://localhost:8000/query` | Retrieve and answer a question |
-| `GET http://localhost:8000/readyz` | Online pipeline readiness |
+| `http://localhost:18000/docs` | Swagger UI for the query gateway |
+| `POST http://localhost:18000/query` | Retrieve and answer a question |
+| `GET http://localhost:18000/readyz` | Online pipeline readiness |
 | `POST http://localhost:8001/ingest` | Admin ingestion from the deployment machine |
 | `http://localhost:3000/d/policy-rag-ops/policy-rag-operations` | Grafana metrics and logs. Sign in as `admin` with your chosen password. |
 | `http://localhost:3000/explore` | Loki log search through Grafana |
@@ -59,6 +59,10 @@ A successful response contains `answer`, `abstained`, `citations`, `claims`, `la
 
 Ingestion accepts a raw PDF as the request body, with `filename` plus optional `source`, `chunk_size`, and `overlap` query parameters. Size limit is 16 MiB and page limit is 100. Use trusted policy documents. For HTTP access control set `QUERY_API_KEY` or `INGEST_API_KEY` in `.env`. Send the corresponding `X-Query-Key` or `X-Ingest-Key` request header. CLI tools read these secrets from the calling shell environment. On Windows, you can use `$env:QUERY_API_KEY = ...` and `$env:INGEST_API_KEY = ...` in the shell that runs those tools.
 
+### Live monitoring and logs
+
+[Open the verified Grafana dashboard](https://eagerplateau897.grafana.net/d/policy-rag-assignment-demo/policy-rag-operations-assignment-demo?from=1796830873975&to=1796830940560&timezone=Asia%2FKarachi). Sign in with the Grafana account that received the Viewer invitation. The link opens the captured smoke-test window. In **Verified smoke test request logs**, look for request ID b3a9866d26e04234bfaca01eb0f0aed8.
+
 ## Independently scale and inspect a replica
 
 ```powershell
@@ -75,8 +79,8 @@ The [50-question reference set](data/evaluation.json) includes paraphrased refer
 
 ```powershell
 .venv\Scripts\python.exe -m tools.dataset --config 256:10 --config 1024:10 --config 512:0 --config 512:20
-.venv\Scripts\python.exe -m tools.evaluate --label baseline --output results/compose-quality.json
-.venv\Scripts\python.exe -m tools.load --compose --mode simulated --seconds 30 --output results/compose-load-simulated.json
+.venv\Scripts\python.exe -m tools.evaluate --url http://127.0.0.1:18000 --label baseline --output results/compose-quality.json
+.venv\Scripts\python.exe -m tools.load --url http://127.0.0.1:18000 --compose --mode simulated --seconds 30 --output results/compose-load-simulated.json
 .venv\Scripts\python.exe -m tools.plot results/compose-load-simulated.json results/compose-load.png
 ```
 
@@ -98,4 +102,4 @@ git remote add origin GITHUB_REPO_URL
 git push -u origin main
 ```
 
-Open the repository after pushing and confirm the examiner can access it. The localhost Grafana URL works during a laptop demo. For remote examination, run Compose on an authorized host and grant the examiner authenticated HTTPS access to Grafana. The current lab provides a packaged Compose deployment and verified native measurements. Full Compose runtime, a GitHub remote, and a remote monitoring URL are handoff items.
+Open the repository after pushing and confirm the examiner can access it. Use the localhost Grafana URL for a laptop demo and the hosted dashboard in [Live monitoring and logs](#live-monitoring-and-logs) for remote review.
